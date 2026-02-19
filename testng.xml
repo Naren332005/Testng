@@ -1,0 +1,40 @@
+
+<suite name="Freshers-TestNG-Suite" parallel="test"  thread-count="4"> 
+
+ 
+
+  <test name="Calculator Tests"> 
+
+    <classes> 
+
+      <class name="test.CalculatorTest"/> 
+
+    </classes> 
+
+  </test> 
+
+ 
+
+  <test name="Project Validation"> 
+
+    <classes> 
+
+      <class name="app.ProjectValidationTest"/> 
+
+    </classes> 
+
+  </test> 
+ <test name="Calculator Divide Test"> 
+
+    <classes> 
+
+      <class name="test.CalculatorDivideTest"/> 
+
+    </classes> 
+
+  </test> 
+ 
+
+ 
+
+</suite> 
